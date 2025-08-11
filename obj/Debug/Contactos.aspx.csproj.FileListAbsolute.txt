@@ -1,0 +1,7 @@
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\bin\Contactos.aspx.dll.config
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\bin\Contactos.aspx.dll
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\bin\Contactos.aspx.pdb
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\obj\Debug\Contactos.aspx.csproj.AssemblyReference.cache
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\obj\Debug\Contactos.aspx.csproj.CoreCompileInputs.cache
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\obj\Debug\Contactos.aspx.dll
+C:\Team Higores\C#\Contactos.aspx\Contactos.aspx\obj\Debug\Contactos.aspx.pdb
